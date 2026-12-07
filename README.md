@@ -185,7 +185,7 @@ A web filter profile decides which websites a policy allows. The FortiGuard cate
 </p>
 
 <p align="center">
-<img src="images/19-webfilter-control-example-com.png" width="900"><br>
+<img src="images/19-webfilter-control-example.com.png" width="900"><br>
 <em>Figure 19 - Control test: example.com still loads, so the filter blocks only the listed site.</em>
 </p>
 
