@@ -199,7 +199,7 @@ An antivirus profile scans files that pass through a policy and blocks the ones 
 The test file is the standard **EICAR** test string, a harmless text file that every antivirus treats as a virus on purpose. It is served from Internet-Client (192.168.65.50) and downloaded by PC-A through policy 1.
 
 <p align="center">
-<img src="images/20-antivirus-eicar-blocked.png" width="900"><br>
+<img src="images/20-antivirus-log-eicar-blocked.png" width="900"><br>
 <em>Figure 20 - PC-A downloads eicar.txt: the test line prints while scanning is off, and wget gets HTTP 403 Forbidden once <code>av-scan block</code> is on.</em>
 </p>
 
@@ -354,6 +354,6 @@ show webfilter urlfilter
 
 <div align="center">
 
-![footer](https://capsule-render.vercel.app/api?type=waving&color=0:2B2B2B,100:EE3124&height=140&section=footer&text=Built%20and%20tested%20by%20Soweto&fontSize=24&fontColor=ffffff&fontAlignY=65)
+![footer](https://capsule-render.vercel.app/api?type=waving&color=0:2B2B2B,100:EE3124&height=140&section=footer&text=Built%20and%20tested%20by%20@mlungisi&fontSize=24&fontColor=ffffff&fontAlignY=65)
 
 </div>
