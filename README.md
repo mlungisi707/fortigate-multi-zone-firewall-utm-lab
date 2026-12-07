@@ -354,6 +354,6 @@ show webfilter urlfilter
 
 <div align="center">
 
-![footer](https://capsule-render.vercel.app/api?type=waving&color=0:2B2B2B,100:EE3124&height=140&section=footer&text=Built%20and%20tested%20by%20@mlungisi&fontSize=24&fontColor=ffffff&fontAlignY=65)
+![footer](https://capsule-render.vercel.app/api?type=waving&color=0:2B2B2B,100:EE3124&height=140&section=footer&text=Built%20and%20tested%20by%20Mlungisi&fontSize=24&fontColor=ffffff&fontAlignY=65)
 
 </div>
