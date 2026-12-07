@@ -67,7 +67,7 @@ First the licence and the ports, then proof that every host can reach the firewa
 </p>
 
 <p align="center">
-<img src="images/04-port1-dmz-config.png" width="900"><br>
+<img src="images/04-port-1-dmz-config.png" width="900"><br>
 <em>Figure 04 - DMZ interface (port1) configuration. It also carries management (ping, https, ssh).</em>
 </p>
 
